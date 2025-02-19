@@ -14,7 +14,7 @@
   <tr>
     <td align="center" width="50%">
       <h3>Andrés David Pérez</h3>
-      <img src="URL_FOTO_ANDRES" alt="Andrés David Pérez" width="120" style="border-radius: 50%;">
+      <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/AndresImg.jpg?raw=true" alt="Andrés David Pérez" width="120" style="border-radius: 50%;">
       <p>[Mini biografía de Andrés]</p>
     </td>
     <td align="center" width="50%">
