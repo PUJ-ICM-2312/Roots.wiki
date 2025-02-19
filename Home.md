@@ -10,33 +10,32 @@
 
 ## 🏆 Equipo: La 501  
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">  
-  <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;">  
-    <img src="URL_FOTO_ANDRES" alt="Andrés David Pérez" width="100" style="border-radius: 50%;">  
-    <h3>Andrés David Pérez</h3>  
-    <p>[Mini biografía de Andrés]</p>  
-  </div>  
-
-  <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;">  
-    <h3>Juan Diego Reyes</h3>
-    <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/JuanDiegoImg.jpg?raw=true" alt="Juan Diego Reyes" width="100" style="border- 
-    radius: 50%;">    
-    <p>Antes que nada buenos días y segundo me llamo Diego, Juan Diego soy programador en el día y programador con Daft Punk de fondo por las nohes, me encantan los asertijos, rompecabezas y los peores chistes que te puedas imaginar</p>  
-  </div>  
-
-  <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;">  
-    <img src="URL_FOTO_DAVID" alt="David Andrés Ramírez" width="100" style="border-radius: 50%;">  
-    <h3>David Andrés Ramírez</h3>  
-    <p>[Mini biografía de David]</p>  
-  </div>  
-
-  <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;"> 
-    <h3>Daniel Fernando González</h3>  
-    <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/Danielimg.jpg?raw=truehttps://github.com/PUJ-ICM- 
-     2312/Roots/blob/main/Imageneswiki/Danielimg.jpg?raw=true" alt="Daniel Fernando González" width="100" style="border-radius: 50%;">  
-    <p>Holaaa soy Daniel. Me gustan los videojuegos, en especial los shooters. Soy una persona bastante habladora, creativa y amo compartir lo que aprendo :D y si algún día dudas de ti, piensa en todo lo que has logrado hasta ahora.</p>  
-  </div>  
-</div>  
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>Andrés David Pérez</h3>
+      <img src="URL_FOTO_ANDRES" alt="Andrés David Pérez" width="120" style="border-radius: 50%;">
+      <p>[Mini biografía de Andrés]</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>Juan Diego Reyes</h3>
+      <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/JuanDiegoImg.jpg?raw=true" alt="Juan Diego Reyes" width="120" style="border-radius: 50%;">
+      <p>Antes que nada buenos días y segundo me llamo Diego, Juan Diego. Soy programador en el día y programador con Daft Punk de fondo por las noches. Me encantan los acertijos, rompecabezas y los peores chistes que te puedas imaginar.</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>David Andrés Ramírez</h3>
+      <img src="URL_FOTO_DAVID" alt="David Andrés Ramírez" width="120" style="border-radius: 50%;">
+      <p>[Mini biografía de David]</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>Daniel Fernando González</h3>
+      <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/Danielimg.jpg?raw=true" alt="Daniel Fernando González" width="120" style="border-radius: 50%;">
+      <p>Holaaa soy Daniel. Me gustan los videojuegos, en especial los shooters. Soy una persona bastante habladora, creativa y amo compartir lo que aprendo :D. Y si algún día dudas de ti, piensa en todo lo que has logrado hasta ahora.</p>
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Objetivos del Proyecto  
 - Crear una experiencia inmobiliaria más rápida y eficiente.  
