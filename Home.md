@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/image-removebg-preview.png?raw=true" alt="Roots Logo" width="150">
+  <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/image-removebg-preview.png?raw=true" alt="Roots Logo" width="150">
 </p>
 
 <h1 align="center">Roots - La 501 🔥</h1>
@@ -18,9 +18,10 @@
   </div>  
 
   <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;">  
-    <img src="URL_FOTO_JUAN" alt="Juan Diego Reyes" width="100" style="border-radius: 50%;">  
-    <h3>Juan Diego Reyes</h3>  
-    <p>[Mini biografía de Juan]</p>  
+    <h3>Juan Diego Reyes</h3>
+    <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/JuanDiegoImg.jpg?raw=true" alt="Juan Diego Reyes" width="100" style="border- 
+    radius: 50%;">    
+    <p>Antes que nada buenos días y segundo me llamo Diego, Juan Diego soy programador en el día y programador con Daft Punk de fondo por las nohes, me encantan los asertijos, rompecabezas y los peores chistes que te puedas imaginar</p>  
   </div>  
 
   <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;">  
@@ -29,10 +30,11 @@
     <p>[Mini biografía de David]</p>  
   </div>  
 
-  <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;">  
-    <img src="URL_FOTO_DANIEL" alt="Daniel Fernando González" width="100" style="border-radius: 50%;">  
+  <div style="width: 250px; padding: 15px; border-radius: 10px; box-shadow: 2px 2px 10px rgba(0,0,0,0.1); text-align: center;"> 
     <h3>Daniel Fernando González</h3>  
-    <p>[Mini biografía de Daniel]</p>  
+    <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/Danielimg.jpg?raw=truehttps://github.com/PUJ-ICM- 
+     2312/Roots/blob/main/Imageneswiki/Danielimg.jpg?raw=true" alt="Daniel Fernando González" width="100" style="border-radius: 50%;">  
+    <p>Holaaa soy Daniel. Me gustan los videojuegos, en especial los shooters. Soy una persona bastante habladora, creativa y amo compartir lo que aprendo :D y si algún día dudas de ti, piensa en todo lo que has logrado hasta ahora.</p>  
   </div>  
 </div>  
 
