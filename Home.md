@@ -1,4 +1,4 @@
-<img src="URL_DEL_LOGO" alt="Roots Logo" width="50"> Roots - La 501
+<img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/image-removebg-preview.png?raw=true" alt="Roots Logo" width="50"> Roots - La 501
 📌 Sobre el Proyecto
 Roots nace para transformar la experiencia inmobiliaria, ofreciendo una plataforma digital intuitiva y rápida para buscar, comparar y seleccionar propiedades. Con funciones innovadoras como el deslizamiento y la búsqueda geolocalizada, facilitamos la conexión directa entre compradores, arrendatarios y propietarios, eliminando intermediarios y ahorrando tiempo.
 
