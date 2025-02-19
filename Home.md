@@ -44,4 +44,4 @@
 - Mejorar la conexión entre compradores, arrendatarios y propietarios.  
 
 ## 📂 Repositorio  
-Puedes acceder al código fuente del proyecto en nuestro [Repositorio de GitHub](pon-aquí-el-link-del-repo).  
+Puedes acceder al código fuente del proyecto en nuestro [Repositorio de GitHub](https://github.com/PUJ-ICM-2312/Roots).  
