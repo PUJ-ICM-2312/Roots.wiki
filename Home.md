@@ -15,7 +15,7 @@
     <td align="center" width="50%">
       <h3>Andrés David Pérez</h3>
       <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/AndresImg.jpg?raw=true" alt="Andrés David Pérez" width="120" style="border-radius: 50%;">
-      <p>[Mini biografía de Andrés]</p>
+      <p>Hola, soy Andres tomo choco listo con pan por las mañanas, me gusta jugar baloncesto y tambien amo programar :D</p>
     </td>
     <td align="center" width="50%">
       <h3>Juan Diego Reyes</h3>
@@ -32,7 +32,7 @@
     <td align="center" width="50%">
       <h3>Daniel Fernando González</h3>
       <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/Danielimg.jpg?raw=true" alt="Daniel Fernando González" width="120" style="border-radius: 50%;">
-      <p>Holaaa soy Daniel. Me gustan los videojuegos, en especial los shooters. Soy una persona bastante habladora, creativa y amo compartir lo que aprendo :D. Y si algún día dudas de ti, piensa en todo lo que has logrado hasta ahora.</p>
+      <p>Holaaa soy Daniel. Me gustan los videojuegos y me gusta las tortillas con queso :), en especial los shooters. Soy una persona bastante habladora, creativa y amo compartir lo que aprendo :D. Y si algún día dudas de ti, piensa en todo lo que has logrado hasta ahora.</p>
     </td>
   </tr>
 </table>
