@@ -19,7 +19,7 @@
     </td>
     <td align="center" width="50%">
       <h3>Juan Diego Reyes</h3>
-      <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/JuanDiegoImg.jpg?raw=true" alt="Juan Diego Reyes" width="120" style="border-radius: 50%;">
+      <img src="https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/JuanDiegoImg.png" alt="Juan Diego Reyes" width="120" style="border-radius: 50%;">
       <p>Antes que nada buenos días y segundo me llamo Diego, Juan Diego. Soy programador en el día y programador con Daft Punk de fondo por las noches. Me encantan los acertijos, rompecabezas y los peores chistes que te puedas imaginar.</p>
     </td>
   </tr>
