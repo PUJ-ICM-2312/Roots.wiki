@@ -2,7 +2,7 @@
 
 ## Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](/Imageneswiki/casos_de_uso)
+![Diagrama de Casos de Uso](https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/casos_de_uso)
 El actor principal es el **Usuario**, quien puede realizar varias acciones dentro del sistema.
 
 ### Casos de Uso Principales
@@ -18,7 +18,7 @@ El actor principal es el **Usuario**, quien puede realizar varias acciones dentr
 
 ## Diagrama de Clases
 
-![Diagrama de Clases](/Imageneswiki/clases)
+![Diagrama de Clases](https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/clases)
 
 Estructura de clases del sistema:
 
