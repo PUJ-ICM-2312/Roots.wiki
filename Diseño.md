@@ -1,5 +1,8 @@
 # Diseño
 
+## Diseño pantallas Figma
+https://www.figma.com/design/OnYgVFO4G9Sq1ehAZiaLd2/Roots?node-id=7-94
+
 ## Diagrama de Casos de Uso
 
 ![Diagrama de Casos de Uso](https://github.com/PUJ-ICM-2312/Roots/blob/main/Imageneswiki/casos_de_uso.png)
